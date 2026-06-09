@@ -1,0 +1,30 @@
+📌 UX Daily — 6월 7일 (1/2)
+
+━━━━━━━━━━━━━━━━
+1️⃣ 너무 빨리 달릴 때 치르는 심리적 대가
+(The psychological cost of moving too fast)
+
+💡 핵심 요약
+• AI 코딩 도구로 프로토타입이 쉬워질수록 설계 고착과 확증 편향 함정에 빠진다.
+• 빠른 구축이 검증을 대체할 수 없다. 팀 투자 규모가 클수록 대안 탐색이 좁혀진다.
+
+🔗 https://uxdesign.cc/the-psychological-cost-of-moving-too-fast-867fb3830722
+━━━━━━━━━━━━━━━━
+2️⃣ 사용자는 당신의 조직도에 관심이 없다
+(Your user doesn't care about your organization chart)
+
+💡 핵심 요약
+• 조직 구조의 균열은 반드시 인터페이스로 표면화된다. 팀 경계는 사용자 지도에 없다.
+• UX 리더는 경험의 소유권을 조직 내에서 정의하는 정치적 작업이 필수다.
+
+🔗 https://uxdesign.cc/your-user-doesnt-care-about-your-organization-chart-39bdde6b3b9c
+━━━━━━━━━━━━━━━━
+3️⃣ 디자인은 살아있다. 이름만 화려하게 바뀌었을 뿐이다.
+(Design's alive and kicking. It just got some flashy new names.)
+
+💡 핵심 요약
+• AI 시대 설계 직군은 사라지지 않는다. 에이전틱 UX, 신뢰 설계자로 전문화된다.
+• 새 직군의 핵심은 픽셀 생산이 아닌 인간-AI 상호작용 조율이다.
+
+🔗 https://uxdesign.cc/designs-alive-and-kicking-it-just-got-some-flashy-new-names-779b4503c869
+━━━━━━━━━━━━━━━━

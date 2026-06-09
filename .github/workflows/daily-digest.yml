@@ -1,0 +1,47 @@
+name: UX Daily Digest
+
+on:
+  schedule:
+    - cron: '0 23 * * *'  # 매일 오후 11시 UTC = 오전 8시 KST
+  workflow_dispatch:       # 수동 실행
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Claude Code CLI 설치
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: .env 생성
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+        run: |
+          echo "KAKAO_REST_API_KEY=${KAKAO_REST_API_KEY}" > .env
+          echo "KAKAO_REFRESH_TOKEN=${KAKAO_REFRESH_TOKEN}" >> .env
+          echo "KAKAO_CLIENT_SECRET=${KAKAO_CLIENT_SECRET}" >> .env
+          echo "KAKAO_ACCESS_TOKEN=" >> .env
+
+      - name: 다이제스트 실행
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: claude --print "/run"
+
+      - name: 로그 커밋
+        if: always()
+        run: |
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add logs/ output/
+          git diff --staged --quiet || git commit -m "digest: $(date -u +%Y-%m-%d)"
+          git push

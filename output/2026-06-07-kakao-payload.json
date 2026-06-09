@@ -1,0 +1,59 @@
+{
+  "object_type": "list",
+  "header_title": "📌 UX Daily — 6월 7일",
+  "header_link": {
+    "web_url": "https://uxdesign.cc",
+    "mobile_web_url": "https://uxdesign.cc"
+  },
+  "contents": [
+    {
+      "title": "너무 빨리 달릴 때 치르는 심리적 대가 (원문: The psychological cost of moving too fast)",
+      "description": "AI 코딩 도구로 프로토타입 제작이 쉬워질수록,\n팀은 디자인 고착과 확증 편향이라는 심리적\n함정에 더 쉽게 빠진다.\n빠른 구축이 검증을 대체할 수 없다. 투자한\n노력이 클수록 대안 탐색이 좁아지며, MVP는\n학습 도구가 아니라 기정사실로 취급된다.",
+      "link": {
+        "web_url": "https://uxdesign.cc/the-psychological-cost-of-moving-too-fast-867fb3830722",
+        "mobile_web_url": "https://uxdesign.cc/the-psychological-cost-of-moving-too-fast-867fb3830722"
+      }
+    },
+    {
+      "title": "사용자는 당신의 조직도에 관심이 없다 (원문: Your user doesn't care about your organization chart)",
+      "description": "조직 구조의 균열은 반드시 인터페이스를\n통해 사용자 경험으로 표면화된다. 사용자는\n팀 경계를 모른 채 불편함만 느낀다.\n광고 삽입, 중복 로그인, 공유 버튼 오작동\n등 사소해 보이는 결함의 뿌리는 팀 간\n소유권 공백과 목표 충돌이다.",
+      "link": {
+        "web_url": "https://uxdesign.cc/your-user-doesnt-care-about-your-organization-chart-39bdde6b3b9c",
+        "mobile_web_url": "https://uxdesign.cc/your-user-doesnt-care-about-your-organization-chart-39bdde6b3b9c"
+      }
+    },
+    {
+      "title": "디자인은 살아있다. 이름만 화려하게 바뀌었을 뿐이다. (원문: Design's alive and kicking. It just got some flashy new names.)",
+      "description": "AI 시대 설계 직군은 사라지는 것이 아니라\n에이전틱 UX 아키텍트, 신뢰 설계자, 생성형\nUI 시스템 아키텍트 등으로 전문화·분화되고\n있다.\n새로운 직군의 공통 핵심은 픽셀 생산이 아닌\n인간-AI 상호작용 조율이다. 비동기 에이전트\n경험 설계, 침입성 관리, 동적 UI 안의\n일관성 유지가 새로운 전문 영역이 된다.",
+      "link": {
+        "web_url": "https://uxdesign.cc/designs-alive-and-kicking-it-just-got-some-flashy-new-names-779b4503c869",
+        "mobile_web_url": "https://uxdesign.cc/designs-alive-and-kicking-it-just-got-some-flashy-new-names-779b4503c869"
+      }
+    },
+    {
+      "title": "아무도 말하지 않는 엔터프라이즈 소프트웨어의 숨은 층 (원문: The Hidden Layer in Enterprise Software Nobody Talks About)",
+      "description": "엔터프라이즈 소프트웨어 설계에서 가장 많이\n간과되는 층은 UI 패턴이 아니라 책임 구조다.\n누가 무엇을 언제 수행하는지를 결정하는\n것이 제품의 실제 작동 방식을 결정한다.\n승인 흐름, 접근 제어, 감사 로그, 상태\n추적은 기능이 아니라 조직적 책임을 인터페이스로\n번역한 결과물이다.",
+      "link": {
+        "web_url": "https://medium.com/design-bootcamp/the-hidden-layer-in-enterprise-software-nobody-talks-about-b3b77a005c93",
+        "mobile_web_url": "https://medium.com/design-bootcamp/the-hidden-layer-in-enterprise-software-nobody-talks-about-b3b77a005c93"
+      }
+    },
+    {
+      "title": "성장이 아닌 돌봄을 위한 설계 (원문: Designing for care, not growth)",
+      "description": "아시아와 서방 전반에 걸친 가정 수축(1인\n가구 증가, 출산율 하락)이 소비 설계의\n근본 전제를 바꾸고 있다. 애완동물 경제는\n그 변화를 가장 먼저, 가장 명확하게\n보여주는 프로토타입이다.\n스마트 급식기와 일본 치유 소설은 같은\n질문에 답한다. 돌봄은 표면적 장식이 아니라\n제품 구조 자체에 내장되어야 한다.",
+      "link": {
+        "web_url": "https://uxdesign.cc/designing-for-care-not-growth-274d460f968c",
+        "mobile_web_url": "https://uxdesign.cc/designing-for-care-not-growth-274d460f968c"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "title": "📬 내일 오전 8시에 또 올게요.",
+      "link": {
+        "web_url": "https://uxdesign.cc",
+        "mobile_web_url": "https://uxdesign.cc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+📌 UX Daily — 6월 7일 (2/2)
+
+━━━━━━━━━━━━━━━━
+4️⃣ 아무도 말하지 않는 엔터프라이즈 소프트웨어의 숨은 층
+(The Hidden Layer in Enterprise Software Nobody Talks About)
+
+💡 핵심 요약
+• 엔터프라이즈 설계에서 가장 간과되는 것은 UI가 아니라 책임 구조다.
+• 승인 흐름, 감사 로그는 기능이 아니라 조직적 책임을 인터페이스로 번역한 것이다.
+
+🔗 https://medium.com/design-bootcamp/the-hidden-layer-in-enterprise-software-nobody-talks-about-b3b77a005c93
+━━━━━━━━━━━━━━━━
+5️⃣ 성장이 아닌 돌봄을 위한 설계
+(Designing for care, not growth)
+
+💡 핵심 요약
+• 가정 수축이 설계의 근본 전제를 바꾼다. 애완동물 경제가 그 변화의 프로토타입이다.
+• 돌봄은 표면 장식이 아니라 제품 구조 자체에 내장되어야 한다.
+
+🔗 https://uxdesign.cc/designing-for-care-not-growth-274d460f968c
+━━━━━━━━━━━━━━━━
+📬 내일 오전 8시에 또 올게요.

@@ -1,0 +1,165 @@
+{
+  "date": "2026-06-07",
+  "articles": [
+    {
+      "title": "The psychological cost of moving too fast",
+      "url": "https://uxdesign.cc/the-psychological-cost-of-moving-too-fast-867fb3830722",
+      "author": "Meg Kurdziolek",
+      "published": "2026-06-06T12:15:43Z",
+      "description": "Explores how rapid prototyping with AI tools can lead to design fixation and confirmation bias. Argues that while building has become cheap, discovery remains essential to avoid launching products nobody wants.",
+      "source": "medium"
+    },
+    {
+      "title": "Employment expiry and the end of workplace loyalty",
+      "url": "https://uxdesign.cc/employment-expiry-and-the-end-of-workplace-loyalty-8d238865a6e9",
+      "author": "Raoul Flaminzeanu",
+      "published": "2026-06-06T12:15:08Z",
+      "description": "Reflects on how employment relationships have shifted from covenant-based loyalty to transactional arrangements. Uses the metaphor of milk expiration to describe how workers now view their jobs without guaranteed stability.",
+      "source": "medium"
+    },
+    {
+      "title": "Your user doesn't care about your organization chart",
+      "url": "https://uxdesign.cc/your-user-doesnt-care-about-your-organization-chart-39bdde6b3b9c",
+      "author": "Wira Indra Kusuma",
+      "published": "2026-06-06T12:13:33Z",
+      "description": "Addresses how internal organizational structures are irrelevant to user experience. Users only encounter what flows through to their interface, not the political or structural decisions behind it.",
+      "source": "medium"
+    },
+    {
+      "title": "Design's alive and kicking. It just got some flashy new names.",
+      "url": "https://uxdesign.cc/designs-alive-and-kicking-it-just-got-some-flashy-new-names-779b4503c869",
+      "author": "Nicole Alexandra Michaelis",
+      "published": "2026-06-05T11:14:48Z",
+      "description": "Maps emerging design roles in the AI era, including embedded AI consultants, agentic UX architects, and trust designers. Argues that design is shifting toward psychology and systems thinking rather than pixel production.",
+      "source": "medium"
+    },
+    {
+      "title": "Designing for care, not growth",
+      "url": "https://uxdesign.cc/designing-for-care-not-growth-274d460f968c",
+      "author": "Dora Czerna",
+      "published": "2026-06-05T11:14:28Z",
+      "description": "Examines how contracting households across Asia and the West are reshaping consumer design priorities. Pet products and healing fiction represent an emerging template for designing around comfort rather than expansion.",
+      "source": "medium"
+    },
+    {
+      "title": "You're not building a product. You're running a project",
+      "url": "https://uxdesign.cc/youre-not-building-a-product-you-re-running-a-project-a8fdec68788c",
+      "author": "Zeeshan Khalid",
+      "published": "2026-06-05T07:39:19Z",
+      "description": "Challenges the distinction between product and project management, arguing that many teams are actually executing isolated initiatives rather than building sustained offerings with long-term vision.",
+      "source": "medium"
+    },
+    {
+      "title": "AI-created document fatigue: how I designed my way out of it",
+      "url": "https://uxdesign.cc/ai-created-document-fatigue-how-i-designed-my-way-out-of-it-1fcd4a565669",
+      "author": "Heenesh Patel",
+      "published": "2026-06-02T21:53:50Z",
+      "description": "Documents building ARC, a voice-first app for reviewing documents away from the desk. Demonstrates how thoughtful design can reclaim personal agency over when and how work gets done during the workday.",
+      "source": "medium"
+    },
+    {
+      "title": "The most important part of building your taste is to hand it off",
+      "url": "https://uxdesign.cc/the-most-important-part-of-building-your-taste-is-to-hand-it-off-be91aeac65d9",
+      "author": "Kai Wong",
+      "published": "2026-06-02T11:08:16Z",
+      "description": "Addresses how design taste becomes more valuable when articulated and shared with teams rather than kept personal. Explores the cost of unspoken aesthetic judgment versus explicit, transferable design principles.",
+      "source": "medium"
+    },
+    {
+      "title": "Default Bias: Who chose your settings?",
+      "url": "https://uxdesign.cc/default-bias-who-chose-your-settings-d2acde25551b",
+      "author": "Bora",
+      "published": "2026-06-02T11:07:25Z",
+      "description": "Examines how pre-selected defaults drive user behavior more powerfully than active choice. Shows that designers bear responsibility for the outcomes their default settings produce across entire user populations.",
+      "source": "medium"
+    },
+    {
+      "title": "The Hidden Layer in Enterprise Software Nobody Talks About",
+      "url": "https://medium.com/design-bootcamp/the-hidden-layer-in-enterprise-software-nobody-talks-about-b3b77a005c93?source=rss------ux_design-5",
+      "author": "Yanshi Tyagi",
+      "published": "2026-06-06T21:23:45Z",
+      "description": "Explores how good UX extends beyond speed and navigation to address deeper enterprise needs",
+      "source": "medium"
+    },
+    {
+      "title": "Trust Becomes the Payment Layer",
+      "url": "https://medium.com/@saturniadesign/agentic-payments-trust-layer-67f4bd38ebaa?source=rss------ux_design-5",
+      "author": "Saturnia Design",
+      "published": "2026-06-06T20:06:27Z",
+      "description": "\"Agentic payments scale on permission, not autonomy. Why consent architecture, mandates, and revocation decide who delegates spending.\"",
+      "source": "medium"
+    },
+    {
+      "title": "AI for Product Designers: How to Improve UX Writing, Flows, and Design Decisions",
+      "url": "https://medium.com/@ayushramawat29/in-blog-1-we-talked-about-using-ai-as-a-productivity-layer-c7c190be7700?source=rss------ux_design-5",
+      "author": "Ayush Ramawat",
+      "published": "2026-06-06T19:41:33Z",
+      "description": "\"AI will not give you perfect design answers, but it can help you spot unclear copy, weak flows, and missing edge cases before users do.\"",
+      "source": "medium"
+    },
+    {
+      "title": "BrewHub: Designing a Coffee-First Super App Experience",
+      "url": "https://medium.com/@rahmaulidya/brewhub-designing-a-coffee-first-super-app-experience-62b95d3b5219?source=rss------ux_design-5",
+      "author": "Rahma Maulidya",
+      "published": "2026-06-06T17:41:18Z",
+      "description": "A mobile product design exploration for café discovery, ordering, payment, tracking, and loyalty",
+      "source": "medium"
+    },
+    {
+      "title": "Web Accessibility Laws: What Actually Applies to Your Business",
+      "url": "https://medium.com/@buzzbronco/web-accessibility-laws-what-actually-applies-to-your-business-76e47b475cbf?source=rss------ux-5",
+      "author": "James Ackerman",
+      "published": "2026-06-06T23:17:53Z",
+      "description": "Business owners often overlook web accessibility requirements. The article examines regulatory frameworks that may already mandate compliance depending on customer location.",
+      "source": "medium"
+    },
+    {
+      "title": "Designers have been designing for the wrong unit of perception.",
+      "url": "https://medium.com/@eyluuulx/designers-have-been-designing-for-the-wrong-unit-of-perception-edef5caaa99a?source=rss------ux-5",
+      "author": "Eylül",
+      "published": "2026-06-06T22:37:17Z",
+      "description": "Examines \"perception, design, and the thing we keep getting wrong,\" challenging conventional assumptions in interaction design.",
+      "source": "medium"
+    },
+    {
+      "title": "Beryl: A New Era of Student Mobility",
+      "url": "https://medium.com/@kaifkreato/beryl-a-new-era-of-student-mobility-576c4a5f4c79?source=rss------ux-5",
+      "author": "Mohammad Kaif",
+      "published": "2026-06-06T21:09:00Z",
+      "description": "A UX case study examining design solutions for university transportation and student mobility challenges.",
+      "source": "medium"
+    },
+    {
+      "title": "Cathedral Cars: An Improved Booking Experience",
+      "url": "https://medium.com/@kaifkreato/cathedral-cars-an-improved-booking-experience-d78714574d56?source=rss------ux-5",
+      "author": "Mohammad Kaif",
+      "published": "2026-06-06T21:00:23Z",
+      "description": "A product design case study demonstrating enhanced user interface and interaction improvements for vehicle reservation systems.",
+      "source": "medium"
+    },
+    {
+      "title": "The Tiny Detail on Your Myntra Package That Most People Miss",
+      "url": "https://medium.com/@veditha888/the-tiny-detail-on-your-myntra-package-that-most-people-miss-39942eaa6f8b?source=rss------ux-5",
+      "author": "Veditha",
+      "published": "2026-06-06T19:31:46Z",
+      "description": "Observes thoughtful design elements in e-commerce packaging, analyzing subtle UX decisions that enhance customer experience.",
+      "source": "medium"
+    },
+    {
+      "title": "Ireland's UX Scene and Layoffs: AI Isn't the Problem. It's an Opportunity",
+      "url": "https://uxplanet.org/irelands-ux-scene-and-layoffs-ai-isn-t-the-problem-it-s-an-opportunity-c27b1eb79136?source=rss------ux-5",
+      "author": "Ultan Ó Broin",
+      "published": "2026-06-06T18:35:58Z",
+      "description": "Discusses the Irish UX job market and reframes AI as creating possibilities rather than presenting threats to professional opportunities.",
+      "source": "medium"
+    },
+    {
+      "title": "GPay Smart Settle",
+      "url": "https://medium.com/@umamahesh.chinchula/gpay-smart-settle-f5ef780ce638?source=rss------product_design-5",
+      "author": "CHINCHULA UMA MAHESWARA RAO",
+      "published": "2026-06-06T18:53:10Z",
+      "description": "Analysis of why zero-balance users made duplicate payments and structural design solutions",
+      "source": "medium"
+    }
+  ]
+}

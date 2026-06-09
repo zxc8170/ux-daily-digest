@@ -1,0 +1,50 @@
+{
+  "date": "2026-06-07",
+  "top5": [
+    {
+      "rank": 1,
+      "title": "The psychological cost of moving too fast",
+      "url": "https://uxdesign.cc/the-psychological-cost-of-moving-too-fast-867fb3830722",
+      "published": "2026-06-06T12:15:43Z",
+      "description": "Explores how rapid prototyping with AI tools can lead to design fixation and confirmation bias. Argues that while building has become cheap, discovery remains essential to avoid launching products nobody wants.",
+      "source": "UX Collective",
+      "reason": "AI 시대 설계자의 가장 흔한 함정을 심리학적으로 분석. 최신 트렌드와 실무자의 일상적 과제를 직결시킨 인사이트."
+    },
+    {
+      "rank": 2,
+      "title": "Your user doesn't care about your organization chart",
+      "url": "https://uxdesign.cc/your-user-doesnt-care-about-your-organization-chart-39bdde6b3b9c",
+      "published": "2026-06-06T12:13:33Z",
+      "description": "Addresses how internal organizational structures are irrelevant to user experience. Users only encounter what flows through to their interface, not the political or structural decisions behind it.",
+      "source": "UX Collective",
+      "reason": "조직 내 UX 리더급이 마주하는 근본적 갈등을 명확히 재프레이밍. 전략적 커뮤니케이션 도구로 활용 가능."
+    },
+    {
+      "rank": 3,
+      "title": "Design's alive and kicking. It just got some flashy new names.",
+      "url": "https://uxdesign.cc/designs-alive-and-kicking-it-just-got-some-flashy-new-names-779b4503c869",
+      "published": "2026-06-05T11:14:48Z",
+      "description": "Maps emerging design roles in the AI era, including embedded AI consultants, agentic UX architects, and trust designers. Argues that design is shifting toward psychology and systems thinking rather than pixel production.",
+      "source": "UX Collective",
+      "reason": "AI 시대 설계 직무의 구체적 변화를 체계적으로 분류. 경력 개발과 팀 구성을 다시 생각하게 하는 전략적 인사이트."
+    },
+    {
+      "rank": 4,
+      "title": "The Hidden Layer in Enterprise Software Nobody Talks About",
+      "url": "https://medium.com/design-bootcamp/the-hidden-layer-in-enterprise-software-nobody-talks-about-b3b77a005c93?source=rss------ux_design-5",
+      "published": "2026-06-06T21:23:45Z",
+      "description": "Explores how good UX extends beyond speed and navigation to address deeper enterprise needs",
+      "source": "Medium",
+      "reason": "B2B 설계자들이 자주 간과하는 엔터프라이즈 소프트웨어의 숨은 계층을 지적. 실무 프로젝트 범위 설정에 직결."
+    },
+    {
+      "rank": 5,
+      "title": "Designing for care, not growth",
+      "url": "https://uxdesign.cc/designing-for-care-not-growth-274d460f968c",
+      "published": "2026-06-05T11:14:28Z",
+      "description": "Examines how contracting households across Asia and the West are reshaping consumer design priorities. Pet products and healing fiction represent an emerging template for designing around comfort rather than expansion.",
+      "source": "UX Collective",
+      "reason": "거시 경제 트렌드(수축하는 가구)가 설계 철학을 어떻게 재정의하는지를 데이터 기반으로 제시. 전략적 리더십 수준의 인사이트."
+    }
+  ]
+}

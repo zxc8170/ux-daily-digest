@@ -1,0 +1,49 @@
+📌 UX Daily — 6월 7일
+
+━━━━━━━━━━━━━━━━
+1️⃣ 너무 빨리 달릴 때 치르는 심리적 대가
+(원문: The psychological cost of moving too fast)
+
+💡 핵심 요약
+• AI 도구로 프로토타입이 쉬워질수록 디자인 고착이 심해진다
+• 발견 단계를 비용이 아닌 위험 관리로 재정당화해야 한다
+
+🔗 https://uxdesign.cc/the-psychological-cost-of-moving-too-fast-867fb3830722
+━━━━━━━━━━━━━━━━
+2️⃣ 사용자는 당신의 조직도에 관심이 없다
+(원문: Your user doesn't care about your organization chart)
+
+💡 핵심 요약
+• 조직 균열은 인터페이스로 표면화되고 비용을 사용자가 치른다
+• UX 리더는 경험 소유권을 정의하는 정치적 작업을 해야 한다
+
+🔗 https://uxdesign.cc/your-user-doesnt-care-about-your-organization-chart-39bdde6b3b9c
+━━━━━━━━━━━━━━━━
+3️⃣ 디자인은 살아있다. 이름만 화려하게 바뀌었을 뿐이다.
+(원문: Design's alive and kicking. It just got some flashy new names.)
+
+💡 핵심 요약
+• AI 시대 설계는 픽셀 제작이 아닌 인간-AI 협업 조율로 전문화된다
+• 인지심리학과 시스템 사고가 다음 10년 상급 설계자의 기준이 된다
+
+🔗 https://uxdesign.cc/designs-alive-and-kicking-it-just-got-some-flashy-new-names-779b4503c869
+━━━━━━━━━━━━━━━━
+4️⃣ 아무도 말하지 않는 엔터프라이즈 소프트웨어의 숨은 층
+(원문: The Hidden Layer in Enterprise Software Nobody Talks About)
+
+💡 핵심 요약
+• 엔터프라이즈 설계에서 가장 중요한 것은 UI 패턴이 아닌 책임 구조다
+• 설계 리뷰에서 '누가 담당하는가'를 반드시 질문해야 한다
+
+🔗 https://medium.com/design-bootcamp/the-hidden-layer-in-enterprise-software-nobody-talks-about-b3b77a005c93
+━━━━━━━━━━━━━━━━
+5️⃣ 성장이 아닌 돌봄을 위한 설계
+(원문: Designing for care, not growth)
+
+💡 핵심 요약
+• 가정 수축이 설계 기본 전제를 바꾸고 있다. 애완동물 경제가 증거다
+• 돌봄은 장식이 아니라 제품 구조에 내장되어야 한다
+
+🔗 https://uxdesign.cc/designing-for-care-not-growth-274d460f968c
+━━━━━━━━━━━━━━━━
+📬 내일 오전 8시에 또 올게요.
