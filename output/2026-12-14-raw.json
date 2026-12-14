@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "title": "Employment expiry and the end of workplace loyalty",
+      "url": "https://uxdesign.cc/employment-expiry-and-the-end-of-workplace-loyalty-8d238865a6e9",
+      "author": "Raoul Flaminzeanu",
+      "published": "2026-06-06T12:15:08Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Reflects on how employment relationships have shifted from covenant-based loyalty to transactional arrangements. Uses the metaphor of milk expiration to describe how workers now view their jobs without guaranteed stability.",
+      "tags": ["UX", "Design", "Leadership", "Work Culture"],
+      "source": "uxdesign.cc"
+    },
+    {
+      "title": "You're not building a product. You're running a project",
+      "url": "https://uxdesign.cc/youre-not-building-a-product-you-re-running-a-project-a8fdec68788c",
+      "author": "Zeeshan Khalid",
+      "published": "2026-06-05T07:39:19Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Challenges the distinction between product and project management, arguing that many teams are actually executing isolated initiatives rather than building sustained offerings with long-term vision.",
+      "tags": ["Product Design", "Product Management", "UX Strategy"],
+      "source": "uxdesign.cc"
+    },
+    {
+      "title": "AI-created document fatigue: how I designed my way out of it",
+      "url": "https://uxdesign.cc/ai-created-document-fatigue-how-i-designed-my-way-out-of-it-1fcd4a565669",
+      "author": "Heenesh Patel",
+      "published": "2026-06-02T21:53:50Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Documents building ARC, a voice-first app for reviewing documents away from the desk. Demonstrates how thoughtful design can reclaim personal agency over when and how work gets done during the workday.",
+      "tags": ["UX Design", "AI", "Product Design", "Voice UI"],
+      "source": "uxdesign.cc"
+    },
+    {
+      "title": "The most important part of building your taste is to hand it off",
+      "url": "https://uxdesign.cc/the-most-important-part-of-building-your-taste-is-to-hand-it-off-be91aeac65d9",
+      "author": "Kai Wong",
+      "published": "2026-06-02T11:08:16Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Addresses how design taste becomes more valuable when articulated and shared with teams rather than kept personal. Explores the cost of unspoken aesthetic judgment versus explicit, transferable design principles.",
+      "tags": ["UX Design", "Design Leadership", "Design Culture"],
+      "source": "uxdesign.cc"
+    },
+    {
+      "title": "Default Bias: Who chose your settings?",
+      "url": "https://uxdesign.cc/default-bias-who-chose-your-settings-d2acde25551b",
+      "author": "Bora",
+      "published": "2026-06-02T11:07:25Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Examines how pre-selected defaults drive user behavior more powerfully than active choice. Shows that designers bear responsibility for the outcomes their default settings produce across entire user populations.",
+      "tags": ["UX Design", "Behavioral Design", "Product Design"],
+      "source": "uxdesign.cc"
+    },
+    {
+      "title": "Trust Becomes the Payment Layer",
+      "url": "https://medium.com/@saturniadesign/agentic-payments-trust-layer-67f4bd38ebaa?source=rss------ux_design-5",
+      "author": "Saturnia Design",
+      "published": "2026-06-06T20:06:27Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Agentic payments scale on permission, not autonomy. Why consent architecture, mandates, and revocation decide who delegates spending.",
+      "tags": ["UX Design", "AI", "Fintech", "Agentic UX"],
+      "source": "medium"
+    },
+    {
+      "title": "AI for Product Designers: How to Improve UX Writing, Flows, and Design Decisions",
+      "url": "https://medium.com/@ayushramawat29/in-blog-1-we-talked-about-using-ai-as-a-productivity-layer-c7c190be7700?source=rss------ux_design-5",
+      "author": "Ayush Ramawat",
+      "published": "2026-06-06T19:41:33Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "AI will not give you perfect design answers, but it can help you spot unclear copy, weak flows, and missing edge cases before users do.",
+      "tags": ["UX Design", "AI", "Product Design", "UX Writing"],
+      "source": "medium"
+    },
+    {
+      "title": "Designers have been designing for the wrong unit of perception",
+      "url": "https://medium.com/@eyluuulx/designers-have-been-designing-for-the-wrong-unit-of-perception-edef5caaa99a?source=rss------ux-5",
+      "author": "Eylül",
+      "published": "2026-06-06T22:37:17Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Examines perception, design, and the thing we keep getting wrong, challenging conventional assumptions in interaction design.",
+      "tags": ["UX Design", "Perception", "Interaction Design"],
+      "source": "medium"
+    },
+    {
+      "title": "Ireland's UX Scene and Layoffs: AI Isn't the Problem. It's an Opportunity",
+      "url": "https://uxplanet.org/irelands-ux-scene-and-layoffs-ai-isn-t-the-problem-it-s-an-opportunity-c27b1eb79136?source=rss------ux-5",
+      "author": "Ultan Ó Broin",
+      "published": "2026-06-06T18:35:58Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Discusses the Irish UX job market and reframes AI as creating possibilities rather than presenting threats to professional opportunities.",
+      "tags": ["UX", "AI", "Career", "Design Industry"],
+      "source": "uxplanet.org"
+    },
+    {
+      "title": "Web Accessibility Laws: What Actually Applies to Your Business",
+      "url": "https://medium.com/@buzzbronco/web-accessibility-laws-what-actually-applies-to-your-business-76e47b475cbf?source=rss------ux-5",
+      "author": "James Ackerman",
+      "published": "2026-06-06T23:17:53Z",
+      "claps": null,
+      "reading_time": null,
+      "excerpt": "Business owners often overlook web accessibility requirements. The article examines regulatory frameworks that may already mandate compliance depending on customer location.",
+      "tags": ["UX", "Accessibility", "Legal", "Web Design"],
+      "source": "medium"
+    }
+  ]
+}

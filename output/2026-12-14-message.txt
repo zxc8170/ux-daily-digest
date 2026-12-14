@@ -1,0 +1,53 @@
+📌 UX Daily — 12월 14일 (1/2)
+
+━━━━━━━━━━━━━━━━
+1️⃣ 취향, 혼자 갖지 말고 팀에 넘겨라
+(원문: The most important part of building your taste is to hand it off)
+
+💡 핵심 요약
+• 취향을 혼자 갖는 건 조직에 낭비다.
+• 명문화해서 팀 설계 원칙으로 만들어라.
+
+🔗 https://uxdesign.cc/the-most-important-part-of-building-your-taste-is-to-hand-it-off-be91aeac65d9
+━━━━━━━━━━━━━━━━
+2️⃣ 제품을 만드는 게 아니라 프로젝트를 돌리고 있다
+(원문: You're not building a product. You're running a project)
+
+💡 핵심 요약
+• 장기 비전 없이 실행만 반복하는 팀이 많다.
+• 로드맵을 제품 전략과 연결해야 한다.
+
+🔗 https://uxdesign.cc/youre-not-building-a-product-you-re-running-a-project-a8fdec68788c
+━━━━━━━━━━━━━━━━
+3️⃣ 디폴트 편향: 그 설정, 누가 골랐나
+(원문: Default Bias: Who chose your settings?)
+
+💡 핵심 요약
+• 기본값이 사용자 행동 전체를 결정한다.
+• 디폴트 설계는 윤리적 선택이다.
+
+🔗 https://uxdesign.cc/default-bias-who-chose-your-settings-d2acde25551b
+━━━━━━━━━━━━━━━━
+---MESSAGE_BREAK---
+📌 UX Daily — 12월 14일 (2/2)
+
+━━━━━━━━━━━━━━━━
+4️⃣ 고용 유통기한과 직장 충성심의 종말
+(원문: Employment expiry and the end of workplace loyalty)
+
+💡 핵심 요약
+• 직장 충성은 이미 거래 관계로 바뀌었다.
+• 커리어 관리는 이제 개인 몫이다.
+
+🔗 https://uxdesign.cc/employment-expiry-and-the-end-of-workplace-loyalty-8d238865a6e9
+━━━━━━━━━━━━━━━━
+5️⃣ AI 문서 피로감, 디자인으로 탈출하다
+(원문: AI-created document fatigue: how I designed my way out of it)
+
+💡 핵심 요약
+• AI 문서 과잉이 업무 집중력을 갉아먹는다.
+• 음성 기반 비동기 리뷰로 주도권을 되찾아라.
+
+🔗 https://uxdesign.cc/ai-created-document-fatigue-how-i-designed-my-way-out-of-it-1fcd4a565669
+━━━━━━━━━━━━━━━━
+📬 내일 오전 8시에 또 올게요.

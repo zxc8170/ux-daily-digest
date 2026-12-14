@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "title_en": "The most important part of building your taste is to hand it off",
+      "title_ko": "취향, 혼자 갖지 말고 팀에 넘겨라",
+      "author": "Kai Wong",
+      "url": "https://uxdesign.cc/the-most-important-part-of-building-your-taste-is-to-hand-it-off-be91aeac65d9",
+      "summary": [
+        "취향을 혼자 갖는 건 조직에 낭비다.",
+        "명문화해서 팀 설계 원칙으로 만들어라."
+      ]
+    },
+    {
+      "title_en": "You're not building a product. You're running a project",
+      "title_ko": "제품을 만드는 게 아니라 프로젝트를 돌리고 있다",
+      "author": "Zeeshan Khalid",
+      "url": "https://uxdesign.cc/youre-not-building-a-product-you-re-running-a-project-a8fdec68788c",
+      "summary": [
+        "장기 비전 없이 실행만 반복하는 팀이 많다.",
+        "로드맵을 제품 전략과 연결해야 한다."
+      ]
+    },
+    {
+      "title_en": "Default Bias: Who chose your settings?",
+      "title_ko": "디폴트 편향: 그 설정, 누가 골랐나",
+      "author": "Bora",
+      "url": "https://uxdesign.cc/default-bias-who-chose-your-settings-d2acde25551b",
+      "summary": [
+        "기본값이 사용자 행동 전체를 결정한다.",
+        "디폴트 설계는 윤리적 선택이다."
+      ]
+    },
+    {
+      "title_en": "Employment expiry and the end of workplace loyalty",
+      "title_ko": "고용 유통기한과 직장 충성심의 종말",
+      "author": "Raoul Flaminzeanu",
+      "url": "https://uxdesign.cc/employment-expiry-and-the-end-of-workplace-loyalty-8d238865a6e9",
+      "summary": [
+        "직장 충성은 이미 거래 관계로 바뀌었다.",
+        "커리어 관리는 이제 개인 몫이다."
+      ]
+    },
+    {
+      "title_en": "AI-created document fatigue: how I designed my way out of it",
+      "title_ko": "AI 문서 피로감, 디자인으로 탈출하다",
+      "author": "Heenesh Patel",
+      "url": "https://uxdesign.cc/ai-created-document-fatigue-how-i-designed-my-way-out-of-it-1fcd4a565669",
+      "summary": [
+        "AI 문서 과잉이 업무 집중력을 갉아먹는다.",
+        "음성 기반 비동기 리뷰로 주도권을 되찾아라."
+      ]
+    }
+  ]
+}
