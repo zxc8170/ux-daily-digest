@@ -1,0 +1,55 @@
+📌 UX Daily — 12월 15일 (1/2)
+
+━━━━━━━━━━━━━━━━
+1️⃣ 2026년 무시할 수 없는 10가지 UX 디자인 전환
+(원문: 10 UX design shifts you can't ignore in 2026)
+
+💡 핵심 요약
+• 에이전틱 UX가 디자이너의 역할을 바꾼다.
+• 화면 제작자가 아닌 시스템 아키텍트가 돼라.
+
+🔗 https://uxdesign.cc/10-ux-design-shifts-you-cant-ignore-in-2026-8f0da1c6741d
+━━━━━━━━━━━━━━━━
+2️⃣ 2026년 가장 많이 읽힌 경험 디자인 트렌드
+(원문: The most popular experience design trends of 2026)
+
+💡 핵심 요약
+• AI 네이티브 시스템과 앰비언트 UX가 지배한다.
+• 보이지 않는 인터페이스 시대에 대비하라.
+
+🔗 https://uxdesign.cc/the-most-popular-experience-design-trends-of-2026-3ca85c8a3e3d
+━━━━━━━━━━━━━━━━
+3️⃣ 마지막 인터페이스 — AI 에이전트가 디자인을 끝내는가
+(원문: The last interface — will AI agents kill design as we know it?)
+
+💡 핵심 요약
+• 디자이너는 사라지지 않고 역할이 전환된다.
+• 제로 플로어 UI로 시스템 규칙을 설계하라.
+
+🔗 https://uxdesign.cc/the-last-interface-6f488a54fc4e
+━━━━━━━━━━━━━━━━
+
+---
+
+📌 UX Daily — 12월 15일 (2/2)
+
+━━━━━━━━━━━━━━━━
+4️⃣ 2027년 UX 트렌드: 인터페이스 너머로
+(원문: UX trends for 2027: beyond interface design)
+
+💡 핵심 요약
+• 핸드오프 설계가 에이전틱 UX의 핵심이다.
+• AI를 부가 기능이 아닌 핵심으로 통합하라.
+
+🔗 https://uxdesign.cc/ux-trends-2027-beyond-interface-design-23e55b1daf07
+━━━━━━━━━━━━━━━━
+5️⃣ 인터페이스가 현장을 떠났다
+(원문: The interface has left the building)
+
+💡 핵심 요약
+• 디자인 대상이 인터랙션에서 인텐트로 이동했다.
+• 시스템이 의도를 읽을 수 있게 설계하라.
+
+🔗 https://uxdesign.cc/the-interface-has-left-the-building-8fdb558d33a9
+━━━━━━━━━━━━━━━━
+📬 내일 오전 8시에 또 올게요.

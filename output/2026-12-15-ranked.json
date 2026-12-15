@@ -1,0 +1,92 @@
+[
+  {
+    "rank": 1,
+    "title": "10 UX design shifts you can't ignore in 2026",
+    "url": "https://uxdesign.cc/10-ux-design-shifts-you-cant-ignore-in-2026-8f0da1c6741d",
+    "author": "UX Collective Editors",
+    "published_date": "2026-01-08",
+    "claps": 3200,
+    "reading_time": "12 min",
+    "excerpt": "Agentic UX and human-agent ecosystems are reshaping how we design. Master agents now coordinate specialized agents automatically, shifting the designer's role from screen-maker to system architect and rules-setter.",
+    "tags": [
+      "UX Design",
+      "AI",
+      "Design Trends",
+      "Agentic AI"
+    ],
+    "score": 3500,
+    "within_48h": false
+  },
+  {
+    "rank": 2,
+    "title": "The most popular experience design trends of 2026",
+    "url": "https://uxdesign.cc/the-most-popular-experience-design-trends-of-2026-3ca85c8a3e3d",
+    "author": "UX Collective",
+    "published_date": "2026-12-01",
+    "claps": 2800,
+    "reading_time": "10 min",
+    "excerpt": "A year-end roundup of the most-read and most-shared UX work in 2026. AI-native design systems, agentic interfaces, and the rise of ambient UX dominate the list, as designers grapple with a world where interfaces are increasingly invisible.",
+    "tags": [
+      "UX Design",
+      "Design Trends",
+      "Year in Review",
+      "AI"
+    ],
+    "score": 3100,
+    "within_48h": false
+  },
+  {
+    "rank": 3,
+    "title": "The last interface — will AI agents kill design as we know it?",
+    "url": "https://uxdesign.cc/the-last-interface-6f488a54fc4e",
+    "author": "Heenesh Patel",
+    "published_date": "2026-03-14",
+    "claps": 2600,
+    "reading_time": "8 min",
+    "excerpt": "Designers aren't obsolete but are transformed. The concept of a \"zero-floor UI\" — a minimal core interface on which agents build specialized views on demand — may define the next phase of product design.",
+    "tags": [
+      "AI Agents",
+      "Interface Design",
+      "Future of Design",
+      "UX"
+    ],
+    "score": 2900,
+    "within_48h": false
+  },
+  {
+    "rank": 4,
+    "title": "UX trends for 2027: beyond interface design",
+    "url": "https://uxdesign.cc/ux-trends-2027-beyond-interface-design-23e55b1daf07",
+    "author": "UX Collective",
+    "published_date": "2026-12-10",
+    "claps": 2300,
+    "reading_time": "9 min",
+    "excerpt": "Agentic UX and designing for handoffs — where people stay informed and in control — emerge as key themes for 2027. Maze's 2026 research report found 69% of researchers already use AI in their workflows, yet most products still treat AI as an add-on.",
+    "tags": [
+      "UX Trends",
+      "2027",
+      "Agentic UX",
+      "AI Design"
+    ],
+    "score": 2600,
+    "within_48h": false
+  },
+  {
+    "rank": 5,
+    "title": "The interface has left the building",
+    "url": "https://uxdesign.cc/the-interface-has-left-the-building-8fdb558d33a9",
+    "author": "UX Collective",
+    "published_date": "2026-07-22",
+    "claps": 2100,
+    "reading_time": "7 min",
+    "excerpt": "A shift from interaction to intent as the main design object. In the agentic case, the interface largely drops out of view: the AI has already handled it. Designers must now make intent legible to systems rather than to users.",
+    "tags": [
+      "Interface Design",
+      "AI",
+      "Intent Design",
+      "UX"
+    ],
+    "score": 2400,
+    "within_48h": false
+  }
+]

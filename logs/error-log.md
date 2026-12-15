@@ -42,3 +42,11 @@
 - 조치: 메시지 발송 단계 미진행. output/2026-12-14-message.txt 는 그대로 보존. sent-history.json / daily-log.md 는 갱신하지 않음 (발송 미완료).
   1. kauth.kakao.com 을 세션 네트워크 허용 목록에 추가하거나, 허용된 환경에서 발송 재실행
   2. 재실행 시 토큰 갱신 → 발송 → 로그 순서로 진행
+
+## 2026-12-15 11:10 UTC - 카카오 Access Token 갱신 실패 (발송 중단)
+
+- 단계: 발송 전 Access Token 갱신 (POST https://kauth.kakao.com/oauth/token)
+- 결과: 요청 실패. 에이전트 프록시가 kauth.kakao.com:443 연결을 HTTP 403(connect_rejected)으로 거부 ("this session's network settings don't allow this host")
+- 조치: 정책에 의한 403이므로 재시도하지 않음. 메시지 발송(kapi.kakao.com) 시도하지 않음. 로그(sent-history.json, daily-log.md)도 갱신하지 않음 (발송 성공 기록이 없으므로 중복 발송 방지 목록에 추가하지 않음)
+- 대상 메시지: output/2026-12-15-message.txt (메시지 1/2, 2/2 미발송)
+- 필요 조치: 세션 네트워크 정책에서 kauth.kakao.com 허용 여부 확인 후 재실행 (/run 또는 /send)
