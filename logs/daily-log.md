@@ -21,3 +21,14 @@
 ## 2026-06-08 재발송
 - 분할 발송 (1/2): 20:39 (result_code: 0), (2/2): 20:39 (result_code: 0)
 
+
+## 2026-12-16
+- 발송 시각: 미발송 (발송 전 Access Token 갱신 실패)
+- 결과: 실패 (kauth.kakao.com 프록시 403 정책 차단, 재시도 안 함) — 상세는 logs/error-log.md 참조
+- 아티클 (발송 예정):
+  1. What AI exposes about design
+  2. Product design in 2026: the beginning of a fantastic voyage?
+  3. How to become an AI Designer
+  4. Are we doing UX for AI the right way?
+  5. Five eras of UX design and the lessons to keep in the AI era
+

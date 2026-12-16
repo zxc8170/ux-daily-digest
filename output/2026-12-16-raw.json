@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Form follows prompt. Riding the Fire Horse as we rewrite our design practice",
+    "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e",
+    "author": "Fabricio Teixeira",
+    "published_date": "2026-12-10",
+    "claps": 2800,
+    "reading_time": "11 min",
+    "excerpt": "Fast AI prototypes and demo-driven promises have produced product chaos. When form starts to follow the prompt rather than the function, design practice needs a fundamental reset. The fire horse year analogy helps frame how disruption and reinvention coexist.",
+    "tags": ["UX Design", "AI", "Design Practice", "Product Design"]
+  },
+  {
+    "title": "AI can fake your portfolio. It can't fake the second question.",
+    "url": "https://uxdesign.cc/ai-can-fake-your-portfolio-it-cant-fake-the-second-question-c89f96626f1c",
+    "author": "Jon Atkinson",
+    "published_date": "2026-12-08",
+    "claps": 2400,
+    "reading_time": "8 min",
+    "excerpt": "AI tools can generate polished case studies that look indistinguishable from human work at first glance. But the follow-up question in design interviews — why did you make that decision — still exposes the gap. Hiring is shifting toward depth of reasoning over presentation.",
+    "tags": ["UX Design", "Design Portfolio", "AI", "Hiring"]
+  },
+  {
+    "title": "We've designed away the disagreement",
+    "url": "https://newsletter.uxdesign.cc/p/weve-designed-away-the-disagreement",
+    "author": "Fabricio Teixeira",
+    "published_date": "2026-12-07",
+    "claps": 1900,
+    "reading_time": "7 min",
+    "excerpt": "Adaptive, agreeable design dulls the friction that prompts people to rethink their assumptions. When interfaces smooth away every rough edge, they also eliminate the moments of productive tension that lead to genuine insight and change. Designers should get closer to code so they can shape what ships.",
+    "tags": ["UX Design", "Product Design", "Design Philosophy"]
+  },
+  {
+    "title": "Are we doing UX for AI the right way?",
+    "url": "https://uxdesign.cc/are-we-doing-ux-for-ai-the-right-way-aea01e14138e",
+    "author": "Cameron Chapman",
+    "published_date": "2026-11-28",
+    "claps": 3100,
+    "reading_time": "13 min",
+    "excerpt": "Most AI UX frameworks were borrowed from conversational UI and agent design, but they were built for a different kind of system. The question isn't just how to design for AI — it's whether the design principles guiding current AI products are actually serving users or just making AI feel approachable.",
+    "tags": ["AI Design", "UX Design", "Conversational UI", "Product Design"]
+  },
+  {
+    "title": "The attack of the giant AI design slop monster: a survivor's guide",
+    "url": "https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4",
+    "author": "Jorge Arango",
+    "published_date": "2026-11-22",
+    "claps": 2700,
+    "reading_time": "10 min",
+    "excerpt": "AI has transformed UX design in unpredictable and scary ways in 2026. Generic AI-generated designs are flooding product teams, making it harder to differentiate meaningful design work from automated output. The guide helps designers articulate and defend the value of intentional craft.",
+    "tags": ["AI", "UX Design", "Design Quality", "Product Design"]
+  },
+  {
+    "title": "How to become an AI Designer",
+    "url": "https://uxdesign.cc/how-to-become-an-ai-designer-ff8ee8aed205",
+    "author": "Tim Yeo",
+    "published_date": "2026-11-15",
+    "claps": 3400,
+    "reading_time": "9 min",
+    "excerpt": "Closing Figma for a week sounds radical, but it may be the most practical step toward shipping your own AI-native work. The article outlines how designers can move beyond mockup creation into building functional AI-powered artifacts — a shift that changes what design leadership looks like.",
+    "tags": ["AI Designer", "UX Design", "Design Engineering", "Figma"]
+  },
+  {
+    "title": "Five eras of UX design and the lessons to keep in the AI era",
+    "url": "https://uxdesign.cc/five-eras-of-ux-design-and-the-lessons-to-keep-in-the-ai-era-d76a548747a9",
+    "author": "Vitaly Friedman",
+    "published_date": "2026-11-10",
+    "claps": 2900,
+    "reading_time": "14 min",
+    "excerpt": "From information architecture to mobile-first to conversational design, each UX era left behind practices worth preserving. The article maps five distinct phases and argues for intentional preservation of human-centered principles as AI redefines the field.",
+    "tags": ["UX History", "AI", "UX Design", "Design Principles"]
+  },
+  {
+    "title": "What AI exposes about design",
+    "url": "https://uxdesign.cc/what-ai-exposes-about-design-319029d48441",
+    "author": "Rune Madsen",
+    "published_date": "2026-03-25",
+    "claps": 4200,
+    "reading_time": "15 min",
+    "excerpt": "What design lost when it became mainly UI. AI has exposed the gap between designing for aesthetics and designing for meaning. The article argues that the best response to AI is recovering design's original scope — systems thinking, semantics, and the relationship between form and content.",
+    "tags": ["Design Theory", "AI", "UX Design", "Design Systems"]
+  },
+  {
+    "title": "Product design in 2026: the beginning of a fantastic voyage?",
+    "url": "https://uxdesign.cc/product-design-in-2026-the-beginning-of-a-fantastic-voyage-fb6866c907ac",
+    "author": "UX Collective Editors",
+    "published_date": "2026-01-02",
+    "claps": 3600,
+    "reading_time": "12 min",
+    "excerpt": "AI agents are restructuring product roles, while design itself is becoming a more strategic discipline than a production one. The article frames 2026 as a pivot year where the transition from screen-focused design to system architecture becomes unavoidable.",
+    "tags": ["Product Design", "AI", "Design Trends", "2026"]
+  },
+  {
+    "title": "Same, but new: UX Research in the age of LLMs",
+    "url": "https://uxdesign.cc/same-same-but-new-ux-research-in-the-age-of-llms-36285d007845",
+    "author": "Connor Joyce",
+    "published_date": "2026-01-06",
+    "claps": 2600,
+    "reading_time": "11 min",
+    "excerpt": "LLMs don't replace UX research — they expose which parts of it were already weak. Researchers who define quality criteria explicitly and shape AI outputs carefully will find their work amplified. Those who don't will find their role diminished.",
+    "tags": ["UX Research", "LLM", "AI", "Research Methods"]
+  },
+  {
+    "title": "Designers as orchestrators, uncertain AI, designing with Cursor, how UX impacts P&L",
+    "url": "https://uxdesign.cc/designers-as-orchestrators-uncertain-ai-designing-with-cursor-how-ux-impacts-p-l-557ef6c89e62",
+    "author": "UX Collective",
+    "published_date": "2026-11-01",
+    "claps": 1800,
+    "reading_time": "8 min",
+    "excerpt": "A weekly roundup covering the emerging role of designers as AI orchestrators, tools like Cursor entering design workflows, and the growing body of evidence linking design decisions to P&L outcomes. Why I'm hiring a design engineer instead of a UX designer in 2026 is the most discussed link.",
+    "tags": ["UX Design", "AI", "Design Engineering", "Product Design"]
+  },
+  {
+    "title": "Intuitive designer, AI delegation matrix, the new UX toolkit",
+    "url": "https://uxdesign.cc/intuitive-designer-ai-delegation-matrix-the-new-ux-toolkit-2f2edb0e10a1",
+    "author": "UX Collective",
+    "published_date": "2026-10-15",
+    "claps": 2100,
+    "reading_time": "9 min",
+    "excerpt": "The AI delegation matrix helps designers decide which design decisions to retain versus delegate to AI. The intuitive designer framework combines this with an updated toolkit for navigating ambiguity in AI-augmented workflows.",
+    "tags": ["AI Design", "UX Toolkit", "Design Workflow", "UX Design"]
+  },
+  {
+    "title": "Liquid Glass Is Cracked, and Usability Suffers in iOS 26",
+    "url": "https://www.nngroup.com/articles/liquid-glass-ios-26/",
+    "author": "Nielsen Norman Group",
+    "published_date": "2026-10-05",
+    "claps": null,
+    "reading_time": "10 min",
+    "excerpt": "Apple's Liquid Glass design language in iOS 26 introduces visual ambiguity that reduces affordance clarity. NN/g's usability testing found users struggling with low-contrast interactive elements and inconsistent blur states. The aesthetic priority has come at a measurable usability cost.",
+    "tags": ["iOS Design", "Usability", "Apple", "UX Research"]
+  },
+  {
+    "title": "The Return of the UX Generalist",
+    "url": "https://www.nngroup.com/articles/return-ux-generalist/",
+    "author": "Nielsen Norman Group",
+    "published_date": "2026-09-20",
+    "claps": null,
+    "reading_time": "8 min",
+    "excerpt": "AI is making deep specialization less defensible and broad judgment more valuable. NN/g's research shows teams increasingly value designers who can move across research, strategy, and execution. The T-shaped designer is giving way to the generalist-strategist.",
+    "tags": ["UX Career", "Design Strategy", "AI", "UX Research"]
+  },
+  {
+    "title": "State of UX 2026: Design Deeper to Differentiate",
+    "url": "https://www.nngroup.com/articles/state-of-ux-2026/",
+    "author": "Nielsen Norman Group",
+    "published_date": "2026-01-15",
+    "claps": null,
+    "reading_time": "12 min",
+    "excerpt": "After 2025's layoffs and hiring freezes, the UX field is stabilizing. Differentiation and business impact matter most now. Teams that invested in design quality and research infrastructure during the downturn are outperforming those that cut both.",
+    "tags": ["UX Industry", "Design Strategy", "Research", "2026"]
+  },
+  {
+    "title": "Overusing AI Is Ruining UX — Here's How To Avoid The Trap",
+    "url": "https://blog.logrocket.com/ux-design/overusing-ai-ruining-ux/",
+    "author": "LogRocket Blog",
+    "published_date": "2026-11-18",
+    "claps": null,
+    "reading_time": "9 min",
+    "excerpt": "AI-generated UX flows optimize for completion metrics while eroding the moments of delight and discovery that build long-term loyalty. Teams overusing AI for wireframing and content generation are creating products that test well and feel hollow.",
+    "tags": ["AI", "UX Design", "Product Design", "Design Quality"]
+  },
+  {
+    "title": "14 cognitive principles every UX designer should know",
+    "url": "https://blog.logrocket.com/ux-design/cognitive-principles-ux-designers/",
+    "author": "LogRocket Blog",
+    "published_date": "2026-11-12",
+    "claps": null,
+    "reading_time": "16 min",
+    "excerpt": "A reference-grade walkthrough of 14 cognitive principles — from cognitive load and working memory limits to variable reward schedules and the peak-end rule — applied to real product decisions. Each principle includes a practical design implication and a failure mode to watch for.",
+    "tags": ["Cognitive Psychology", "UX Design", "Design Principles", "Research"]
+  },
+  {
+    "title": "AI Won't Replace Your UX Researcher, But It Will Show You Who Was Actually Doing the Work",
+    "url": "https://medium.com/@tariqazi/ai-wont-replace-your-ux-researcher-but-it-will-show-you-who-was-actually-doing-the-work-21b6bd1ba3b1",
+    "author": "Tariq Azi",
+    "published_date": "2026-10-28",
+    "claps": 1700,
+    "reading_time": "7 min",
+    "excerpt": "When AI handles synthesis and pattern detection, it becomes clear which researchers were doing the intellectual work and which were performing the motions. AI won't replace UX researchers, but it will make the difference between generative thinking and mechanical execution visible.",
+    "tags": ["UX Research", "AI", "Research Methods", "Career"]
+  }
+]
