@@ -1,0 +1,55 @@
+=== MESSAGE 1 ===
+📌 UX Daily — 12월 17일 (1/2)
+
+━━━━━━━━━━━━━━━━
+1️⃣ AI가 드러낸 디자인의 민낯
+(원문: What AI exposes about design)
+
+💡 핵심 요약
+• AI는 미학과 의미 사이의 간극을 드러낸다.
+• 시스템 사고와 의미론이 AI 시대 핵심이다.
+
+🔗 https://uxdesign.cc/what-ai-exposes-about-design-319029d48441
+━━━━━━━━━━━━━━━━
+2️⃣ 2026년 프로덕트 디자인: 대전환의 시작
+(원문: Product design in 2026: the beginning of a fantastic voyage?)
+
+💡 핵심 요약
+• 디자인은 생산이 아닌 전략 분야로 이동 중이다.
+• 2026년은 시스템 아키텍처 전환의 변곡점이다.
+
+🔗 https://uxdesign.cc/product-design-in-2026-the-beginning-of-a-fantastic-voyage-fb6866c907ac
+━━━━━━━━━━━━━━━━
+3️⃣ AI 디자이너가 되는 법
+(원문: How to become an AI Designer)
+
+💡 핵심 요약
+• AI 아티팩트 직접 구현이 디자이너의 다음 단계다.
+• Figma 없이 작업하는 한 주가 전환점이 된다.
+
+🔗 https://uxdesign.cc/how-to-become-an-ai-designer-ff8ee8aed205
+━━━━━━━━━━━━━━━━
+
+=== MESSAGE 2 ===
+📌 UX Daily — 12월 17일 (2/2)
+
+━━━━━━━━━━━━━━━━
+4️⃣ AI를 위한 UX를 제대로 하고 있는가
+(원문: Are we doing UX for AI the right way?)
+
+💡 핵심 요약
+• 현재 AI UX 프레임워크는 잘못된 전제에 기반한다.
+• 원칙 차용이 아닌 AI 고유 디자인 원리가 필요하다.
+
+🔗 https://uxdesign.cc/are-we-doing-ux-for-ai-the-right-way-aea01e14138e
+━━━━━━━━━━━━━━━━
+5️⃣ UX 디자인의 다섯 시대와 AI 시대에 남길 교훈
+(원문: Five eras of UX design and the lessons to keep in the AI era)
+
+💡 핵심 요약
+• UX 5개 시대 각각에 보존해야 할 원칙이 있다.
+• AI 시대에도 인간 중심 원칙을 지켜야 한다.
+
+🔗 https://uxdesign.cc/five-eras-of-ux-design-and-the-lessons-to-keep-in-the-ai-era-d76a548747a9
+━━━━━━━━━━━━━━━━
+📬 내일 오전 8시에 또 올게요.

@@ -1,0 +1,62 @@
+[
+  {
+    "rank": 1,
+    "score": 4700,
+    "title": "What AI exposes about design",
+    "url": "https://uxdesign.cc/what-ai-exposes-about-design-319029d48441",
+    "author": "Rune Madsen",
+    "published_date": "2026-03-25",
+    "claps": 4200,
+    "reading_time": "15 min",
+    "excerpt": "What design lost when it became mainly UI. AI has exposed the gap between designing for aesthetics and designing for meaning. The article argues that the best response to AI is recovering design's original scope — systems thinking, semantics, and the relationship between form and content.",
+    "tags": ["Design Theory", "AI", "UX Design", "Design Systems"]
+  },
+  {
+    "rank": 2,
+    "score": 4100,
+    "title": "Product design in 2026: the beginning of a fantastic voyage?",
+    "url": "https://uxdesign.cc/product-design-in-2026-the-beginning-of-a-fantastic-voyage-fb6866c907ac",
+    "author": "UX Collective Editors",
+    "published_date": "2026-01-02",
+    "claps": 3600,
+    "reading_time": "12 min",
+    "excerpt": "AI agents are restructuring product roles, while design itself is becoming a more strategic discipline than a production one. The article frames 2026 as a pivot year where the transition from screen-focused design to system architecture becomes unavoidable.",
+    "tags": ["Product Design", "AI", "Design Trends", "2026"]
+  },
+  {
+    "rank": 3,
+    "score": 3800,
+    "title": "How to become an AI Designer",
+    "url": "https://uxdesign.cc/how-to-become-an-ai-designer-ff8ee8aed205",
+    "author": "Tim Yeo",
+    "published_date": "2026-11-15",
+    "claps": 3400,
+    "reading_time": "9 min",
+    "excerpt": "Closing Figma for a week sounds radical, but it may be the most practical step toward shipping your own AI-native work. The article outlines how designers can move beyond mockup creation into building functional AI-powered artifacts — a shift that changes what design leadership looks like.",
+    "tags": ["AI Designer", "UX Design", "Design Engineering", "Figma"]
+  },
+  {
+    "rank": 4,
+    "score": 3500,
+    "title": "Are we doing UX for AI the right way?",
+    "url": "https://uxdesign.cc/are-we-doing-ux-for-ai-the-right-way-aea01e14138e",
+    "author": "Cameron Chapman",
+    "published_date": "2026-11-28",
+    "claps": 3100,
+    "reading_time": "13 min",
+    "excerpt": "Most AI UX frameworks were borrowed from conversational UI and agent design, but they were built for a different kind of system. The question isn't just how to design for AI — it's whether the design principles guiding current AI products are actually serving users or just making AI feel approachable.",
+    "tags": ["AI Design", "UX Design", "Conversational UI", "Product Design"]
+  },
+  {
+    "rank": 5,
+    "score": 3400,
+    "title": "Five eras of UX design and the lessons to keep in the AI era",
+    "url": "https://uxdesign.cc/five-eras-of-ux-design-and-the-lessons-to-keep-in-the-ai-era-d76a548747a9",
+    "author": "Vitaly Friedman",
+    "published_date": "2026-11-10",
+    "claps": 2900,
+    "reading_time": "14 min",
+    "excerpt": "From information architecture to mobile-first to conversational design, each UX era left behind practices worth preserving. The article maps five distinct phases and argues for intentional preservation of human-centered principles as AI redefines the field.",
+    "tags": ["UX History", "AI", "UX Design", "Design Principles"]
+  }
+]

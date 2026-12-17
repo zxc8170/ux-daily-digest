@@ -1,0 +1,52 @@
+[
+  {
+    "rank": 1,
+    "title": "What AI exposes about design",
+    "korean_title": "AI가 드러낸 디자인의 민낯",
+    "url": "https://uxdesign.cc/what-ai-exposes-about-design-319029d48441",
+    "author": "Rune Madsen",
+    "translation": "디자인이 UI 중심으로 좁아지면서 잃어버린 것들이 있다. AI는 미학을 위한 디자인과 의미를 위한 디자인 사이의 간극을 적나라하게 드러냈다. 저자는 AI에 대한 가장 올바른 대응이 디자인 본래의 범위—시스템 사고, 의미론, 형식과 내용의 관계—를 되찾는 것이라고 주장한다.",
+    "summary_line1": "AI는 미학과 의미 사이의 간극을 드러낸다.",
+    "summary_line2": "시스템 사고와 의미론이 AI 시대 핵심이다."
+  },
+  {
+    "rank": 2,
+    "title": "Product design in 2026: the beginning of a fantastic voyage?",
+    "korean_title": "2026년 프로덕트 디자인: 대전환의 시작",
+    "url": "https://uxdesign.cc/product-design-in-2026-the-beginning-of-a-fantastic-voyage-fb6866c907ac",
+    "author": "UX Collective Editors",
+    "translation": "AI 에이전트가 프로덕트 역할을 재편하면서, 디자인 자체가 생산 중심에서 전략 중심 분야로 이동하고 있다. 저자는 2026년을 화면 중심 디자인에서 시스템 아키텍처로의 전환이 불가피해지는 변곡점으로 규정한다.",
+    "summary_line1": "디자인은 생산이 아닌 전략 분야로 이동 중이다.",
+    "summary_line2": "2026년은 시스템 아키텍처 전환의 변곡점이다."
+  },
+  {
+    "rank": 3,
+    "title": "How to become an AI Designer",
+    "korean_title": "AI 디자이너가 되는 법",
+    "url": "https://uxdesign.cc/how-to-become-an-ai-designer-ff8ee8aed205",
+    "author": "Tim Yeo",
+    "translation": "일주일간 Figma를 닫는 것은 급진적으로 들리지만, 실제로 AI 네이티브 작업물을 직접 만들어보는 가장 현실적인 첫걸음일 수 있다. 저자는 디자이너가 목업 제작을 넘어 기능하는 AI 기반 아티팩트를 직접 구현하는 단계로 나아가는 방법을 제시한다. 이 전환은 디자인 리더십의 의미 자체를 바꿔놓는다.",
+    "summary_line1": "AI 아티팩트 직접 구현이 디자이너의 다음 단계다.",
+    "summary_line2": "Figma 없이 작업하는 한 주가 전환점이 된다."
+  },
+  {
+    "rank": 4,
+    "title": "Are we doing UX for AI the right way?",
+    "korean_title": "우리는 AI를 위한 UX를 제대로 하고 있는가",
+    "url": "https://uxdesign.cc/are-we-doing-ux-for-ai-the-right-way-aea01e14138e",
+    "author": "Cameron Chapman",
+    "translation": "현재 대부분의 AI UX 프레임워크는 대화형 UI와 에이전트 디자인에서 차용했지만, 그것들은 본래 다른 종류의 시스템을 위해 만들어진 것이다. 핵심 질문은 AI를 위해 어떻게 디자인하느냐가 아니라, 현재 AI 프로덕트를 이끄는 디자인 원칙이 실제로 사용자에게 도움이 되는지, 아니면 AI를 친근하게 보이게 만드는 데 그치는지다.",
+    "summary_line1": "현재 AI UX 프레임워크는 잘못된 전제에 기반한다.",
+    "summary_line2": "원칙 차용이 아닌 AI 고유 디자인 원리가 필요하다."
+  },
+  {
+    "rank": 5,
+    "title": "Five eras of UX design and the lessons to keep in the AI era",
+    "korean_title": "UX 디자인의 다섯 시대와 AI 시대에 남길 교훈",
+    "url": "https://uxdesign.cc/five-eras-of-ux-design-and-the-lessons-to-keep-in-the-ai-era-d76a548747a9",
+    "author": "Vitaly Friedman",
+    "translation": "정보 아키텍처부터 모바일 퍼스트, 대화형 디자인에 이르기까지, 각 UX 시대는 보존할 가치가 있는 실천들을 남겼다. 저자는 다섯 가지 뚜렷한 단계를 정리하며, AI가 분야를 재정의하는 지금 인간 중심 원칙을 의도적으로 보존해야 한다고 주장한다.",
+    "summary_line1": "UX 5개 시대 각각에 보존해야 할 원칙이 있다.",
+    "summary_line2": "AI 시대에도 인간 중심 원칙을 지켜야 한다."
+  }
+]
