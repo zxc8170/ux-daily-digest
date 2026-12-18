@@ -32,3 +32,6 @@
   4. Are we doing UX for AI the right way?
   5. Five eras of UX design and the lessons to keep in the AI era
 
+
+## 2026-12-18
+- 결과: 미발송 (수집 단계에서 네트워크 403 차단) — 상세는 logs/error-log.md 참조
