@@ -32,3 +32,6 @@
   4. Are we doing UX for AI the right way?
   5. Five eras of UX design and the lessons to keep in the AI era
 
+
+## 2026-12-21
+- 발송 시각: 미발송 (수집 단계 실패: Medium 피드 호스트 프록시 403 차단)

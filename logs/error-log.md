@@ -64,3 +64,9 @@
 - 조치: 정책 차단(403)이므로 재시도하지 않음. /root/.ccr/README.md 기준 우회 시도하지 않음. 갱신 실패 기준에 따라 발송(kapi.kakao.com 호출)은 중단.
 - 영향: 메시지 1(1/2), 2(2/2) 모두 미발송. sent-history.json에는 URL을 추가하지 않음 (발송 성공 아님). output/2026-12-17-message.txt 는 그대로 보존.
 - 필요 조치: 이 세션의 네트워크 정책에서 kauth.kakao.com 허용 후 재실행 (/send 또는 /run). 2026-12-15, 12-16에 이어 연속 3회째 같은 원인으로 미발송 상태이므로, 허용 여부를 먼저 확인할 것.
+
+## 2026-12-21 — 수집 실패 (scraper)
+- 단계: 1. scraper (Medium RSS 수집)
+- 원인: uxdesign.cc:443, medium.com:443 연결이 에이전트 프록시에서 HTTP 403(connect_rejected)으로 차단됨. 우회 시도 안 함.
+- 영향: 후보 0개, output/2026-12-21-raw.json 미생성. ranker~sender 단계 실행 불가, 미발송.
+- 필요 조치: 세션 네트워크 정책에서 uxdesign.cc, medium.com (및 발송용 kauth.kakao.com, kapi.kakao.com) 허용 후 재실행.
