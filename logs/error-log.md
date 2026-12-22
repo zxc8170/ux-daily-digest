@@ -64,3 +64,10 @@
 - 조치: 정책 차단(403)이므로 재시도하지 않음. /root/.ccr/README.md 기준 우회 시도하지 않음. 갱신 실패 기준에 따라 발송(kapi.kakao.com 호출)은 중단.
 - 영향: 메시지 1(1/2), 2(2/2) 모두 미발송. sent-history.json에는 URL을 추가하지 않음 (발송 성공 아님). output/2026-12-17-message.txt 는 그대로 보존.
 - 필요 조치: 이 세션의 네트워크 정책에서 kauth.kakao.com 허용 후 재실행 (/send 또는 /run). 2026-12-15, 12-16에 이어 연속 3회째 같은 원인으로 미발송 상태이므로, 허용 여부를 먼저 확인할 것.
+
+## 2026-12-22 — 파이프라인 중단 (네트워크 정책 차단)
+- 단계: 1. scraper (RSS 수집) 시작 전 연결 확인
+- 원인: 에이전트 프록시가 uxdesign.cc, medium.com, kauth.kakao.com, kapi.kakao.com 전부 HTTP 403(connect_rejected, "this session's network settings don't allow this host")으로 거부.
+- 조치: 정책 차단이므로 우회·재시도하지 않음. 수집·번역·발송 모두 미실행. sent-history.json 변경 없음.
+- 영향: 12-22 다이제스트 미발송. 12-15 이후 연속 미발송.
+- 필요 조치: 이 루틴 환경의 네트워크 정책에서 위 4개 호스트 허용 후 재실행.
