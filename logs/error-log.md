@@ -70,3 +70,9 @@
 - 원인: 에이전트 프록시가 uxdesign.cc:443, medium.com:443 연결을 HTTP 403(connect_rejected, 세션 네트워크 정책)으로 거부.
 - 조치: 정책 차단이므로 재시도·우회하지 않음. raw.json 미생성, 이후 단계(ranker~sender) 실행 안 함. 발송 없음.
 - 필요 조치: 세션 네트워크 정책에서 uxdesign.cc, medium.com, kauth.kakao.com, kapi.kakao.com 허용 후 재실행.
+
+## 2026-12-25 — 수집 실패 (미디엄 RSS 접근 불가)
+- 단계: scraper (uxdesign.cc/feed, medium.com/feed/tag/ux-design, ux, product-design)
+- 원인: 에이전트 프록시가 uxdesign.cc:443, medium.com:443 연결을 HTTP 403(connect_rejected, 세션 네트워크 정책)으로 거부.
+- 조치: 정책 차단이므로 재시도·우회하지 않음. raw.json 미생성, 이후 단계 실행 안 함. 발송 없음.
+- 필요 조치: 세션 네트워크 정책에서 uxdesign.cc, medium.com, kauth.kakao.com, kapi.kakao.com 허용 후 재실행. (12-24에 이어 연속 실패)
